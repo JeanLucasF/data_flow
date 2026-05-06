@@ -1,0 +1,6 @@
+local_var.py
+.env
+__pycache__/
+*.pyc
+.venv/
+.streamlit/
